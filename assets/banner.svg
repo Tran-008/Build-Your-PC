@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Build Your PC Banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06080c"/>
+      <stop offset="60%" stop-color="#0b0f16"/>
+      <stop offset="100%" stop-color="#11091a"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00e5ff"/>
+      <stop offset="55%" stop-color="#c6ff3d"/>
+      <stop offset="100%" stop-color="#ff3d9a"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#00e5ff" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-weight: 800; letter-spacing: -1px; }
+      .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+      @keyframes flow { to { stroke-dashoffset: -40; } }
+      .led { animation: blink 1.4s ease-in-out infinite; }
+      .trace { stroke-dasharray: 8 6; animation: flow 1.5s linear infinite; }
+    </style>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+  <circle cx="980" cy="140" r="165" fill="#00e5ff" opacity="0.08"/>
+  <circle cx="880" cy="240" r="140" fill="#ff3d9a" opacity="0.08"/>
+
+  <g transform="translate(64, 58)">
+    <rect width="278" height="28" rx="14" fill="#0d1522" stroke="#00e5ff" stroke-opacity="0.45"/>
+    <circle cx="16" cy="14" r="4.5" fill="#00e5ff" class="led"/>
+    <text x="30" y="18.5" class="m" font-size="11.5" fill="#00e5ff" letter-spacing="1.2">INDIA PC BUILDER // ZERO-BUILD</text>
+
+    <text x="0" y="78" class="t" font-size="46" fill="#e6edf7">BUILD<tspan fill="#00e5ff">//</tspan>YOUR<tspan fill="#ff3d9a">//</tspan>PC</text>
+    <text x="2" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16.5" fill="#94a3b8">
+      Pick, compare &amp; validate CPU, GPU, RAM &amp; SSD builds with Redis-cached pricing and Amazon cart export.
+    </text>
+
+    <g transform="translate(0, 140)">
+      <rect x="0" y="0" width="112" height="30" rx="8" fill="#0f1520" stroke="#1a2332"/>
+      <text x="14" y="19" class="m" font-size="12" fill="#00e5ff">🖥️ 20 CPUs</text>
+      <rect x="122" y="0" width="122" height="30" rx="8" fill="#0f1520" stroke="#1a2332"/>
+      <text x="136" y="19" class="m" font-size="12" fill="#ff3d9a">🎮 RTX 50s</text>
+      <rect x="254" y="0" width="144" height="30" rx="8" fill="#0f1520" stroke="#1a2332"/>
+      <text x="268" y="19" class="m" font-size="12" fill="#c6ff3d">⚡ Compat Guard</text>
+      <rect x="408" y="0" width="146" height="30" rx="8" fill="#0f1520" stroke="#1a2332"/>
+      <text x="422" y="19" class="m" font-size="12" fill="#fbbf24">🛒 Amazon Cart</text>
+    </g>
+  </g>
+
+  <!-- Stylized Motherboard / Spec Rig -->
+  <g transform="translate(835, 46)">
+    <rect width="300" height="208" rx="16" fill="#0b0f16" stroke="#243047" stroke-width="1.5"/>
+    <path class="trace" d="M 30 92 L 130 92 L 155 118 L 265 118" fill="none" stroke="#00e5ff" stroke-width="1.8" opacity="0.8"/>
+    <path class="trace" d="M 30 144 L 110 144 L 135 118" fill="none" stroke="#ff3d9a" stroke-width="1.8" opacity="0.8"/>
+
+    <rect x="22" y="24" width="118" height="48" rx="8" fill="#0f172a" stroke="#00e5ff"/>
+    <text x="34" y="45" class="m" font-size="10" fill="#00e5ff">CPU SOCKET</text>
+    <text x="34" y="62" class="m" font-size="12" fill="#e6edf7">AM5 / LGA1700</text>
+
+    <rect x="158" y="24" width="120" height="48" rx="8" fill="#0f172a" stroke="#ff3d9a"/>
+    <text x="170" y="45" class="m" font-size="10" fill="#ff3d9a">GPU BAY</text>
+    <text x="170" y="62" class="m" font-size="12" fill="#e6edf7">RTX 50 Series</text>
+
+    <rect x="22" y="132" width="256" height="54" rx="8" fill="#0e1522" stroke="#1e293b"/>
+    <text x="34" y="154" class="m" font-size="11" fill="#c6ff3d">✓ DDR5 &amp; Wattage Check Passed</text>
+    <text x="34" y="174" class="m" font-size="10.5" fill="#94a3b8">Redis Price Cache · ZenRows API</text>
+  </g>
+</svg>
